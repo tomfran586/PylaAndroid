@@ -34,7 +34,7 @@ jobs:
         run: |
           for i in 1 2 3 4; do
             gradle assembleDebug && exit 0
-            echo "Intento $i falló. Reintentando en 40s..."
+            echo "Intento $i fallo. Reintentando en 40s..."
             sleep 40
           done
           exit 1
